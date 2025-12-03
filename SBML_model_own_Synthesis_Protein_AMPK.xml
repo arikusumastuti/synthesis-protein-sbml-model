@@ -1,0 +1,713 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbml xmlns="http://www.sbml.org/sbml/level2/version4" level="2" version="4">
+  <model metaid="model_001" id="model_001" name="Kusumastuti2025 - Protein synthesis model in muscle cell">
+    <annotation>
+      <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:vCard="http://www.w3.org/2001/vcard-rdf/3.0#" xmlns:bqbiol="http://biomodels.net/biology-qualifiers/" xmlns:bqmodel="http://biomodels.net/model-qualifiers/">
+        <rdf:Description rdf:about="#model_001">
+          <dc:creator>
+            <rdf:Bag>
+              <rdf:li rdf:parseType="Resource">
+                <vCard:N rdf:parseType="Resource">
+                  <vCard:Family>Ari</vCard:Family>
+                  <vCard:Given>Kusumastuti</vCard:Given>
+                </vCard:N>
+                <vCard:EMAIL>arikusumastuti@gmail.com</vCard:EMAIL>
+                <vCard:ORG rdf:parseType="Resource">
+                  <vCard:Orgname>Institut Teknologi Sepuluh Nopember</vCard:Orgname>
+                </vCard:ORG>
+              </rdf:li>
+              <rdf:li rdf:parseType="Resource">
+                <vCard:N rdf:parseType="Resource">
+                  <vCard:Family>Akhmad</vCard:Family>
+                  <vCard:Given>Roziqin</vCard:Given>
+                </vCard:N>
+                <vCard:EMAIL>roziqinakhmad14juli@gmail.com</vCard:EMAIL>
+                <vCard:ORG rdf:parseType="Resource">
+                  <vCard:Orgname>Universitas Islam Negeri Maulana Malik Ibrahim Malang</vCard:Orgname>
+                </vCard:ORG>
+              </rdf:li>
+            </rdf:Bag>
+          </dc:creator>
+          <bqbiol:hasTaxon>
+            <rdf:Bag>
+              <rdf:li rdf:resource="http://identifiers.org/taxonomy/9606"/>
+            </rdf:Bag>
+          </bqbiol:hasTaxon>
+        </rdf:Description>
+      </rdf:RDF>
+    </annotation>
+    <listOfCompartments>
+      <compartment metaid="compartments_001" id="cellvolume" name="cellvolume" size="1"/>
+    </listOfCompartments>
+    <listOfSpecies>
+      <species metaid="species_001" id="pAMPK" name="pAMPK" compartment="cellvolume" initialConcentration="0.58691506"/>
+      <species metaid="species_002" id="TSC2" name="TSC2" compartment="cellvolume" initialConcentration="0.42695377"/>
+      <species metaid="species_003" id="pTSC2" name="pTSC2" compartment="cellvolume" initialConcentration="0.559465181604398"/>
+      <species metaid="species_004" id="RhebGTP" name="RhebGTP" compartment="cellvolume" initialConcentration="0.807700669730684"/>
+      <species metaid="species_005" id="RhebGDP" name="RhebGDP" compartment="cellvolume" initialConcentration="0.47204558388924"/>
+      <species metaid="species_006" id="ZGEF" name="ZGEF" compartment="cellvolume" initialConcentration="0.895627044278466"/>
+      <species metaid="species_007" id="mTORC1" name="mTORC1" compartment="cellvolume" initialConcentration="0.71953194"/>
+      <species metaid="species_008" id="PRAS40" name="PRAS40" compartment="cellvolume" initialConcentration="0.732175"/>
+      <species metaid="species_009" id="Raptor" name="Raptor" compartment="cellvolume" initialConcentration="0.546443784728596"/>
+      <species metaid="species_010" id="pRaptor" name="pRaptor" compartment="cellvolume" initialConcentration="0.904742187208603"/>
+      <species metaid="species_011" id="Deptor" name="Deptor" compartment="cellvolume" initialConcentration="0.701373001113061"/>
+      <species metaid="species_012" id="mLST8" name="mLST8" compartment="cellvolume" initialConcentration="0.173019153582574"/>
+      <species metaid="species_013" id="pmTORC1" name="pmTORC1" compartment="cellvolume" initialConcentration="0.153782237445991"/>
+      <species metaid="species_014" id="S6K1" name="S6K1" compartment="cellvolume" initialConcentration="0.641785068655473"/>
+      <species metaid="species_015" id="pS6K1" name="pS6K1" compartment="cellvolume" initialConcentration="0.40930787"/>
+      <species metaid="species_016" id="C1" name="C1" compartment="cellvolume" initialConcentration="0.321538474325857"/>
+      <species metaid="species_017" id="C2" name="C2" compartment="cellvolume" initialConcentration="0.843751168611364"/>
+      <species metaid="species_018" id="C3" name="C3" compartment="cellvolume" initialConcentration="0.386532034398455"/>
+      <species metaid="species_019" id="C4" name="C4" compartment="cellvolume" initialConcentration="0.65249927878941"/>
+      <species metaid="species_020" id="C5" name="C5" compartment="cellvolume" initialConcentration="0.450811987861527"/>
+      <species metaid="species_021" id="C6" name="C6" compartment="cellvolume" initialConcentration="0.0997769673941745"/>
+      <species metaid="species_022" id="C7" name="C7" compartment="cellvolume" initialConcentration="0.041867188710878"/>
+      <species metaid="species_023" id="C8" name="C8" compartment="cellvolume" initialConcentration="0.902791859052264"/>
+      <species metaid="species_024" id="C9" name="C9" compartment="cellvolume" initialConcentration="0.260536429274002"/>
+      <species metaid="species_025" id="C10" name="C10" compartment="cellvolume" initialConcentration="0.849285443346089"/>
+      <species metaid="species_026" id="C11" name="C11" compartment="cellvolume" initialConcentration="0.275733505544712"/>
+    </listOfSpecies>
+    <listOfParameters>
+      <parameter metaid="parameters_001" name="k1 " value="0.0547844988550569"/>
+      <parameter metaid="parameters_002" name="k_1 " value="18.2533384606784"/>
+      <parameter metaid="parameters_003" name="k2 " value="1.021210731679"/>
+      <parameter metaid="parameters_004" name="k3 " value="1.86720018198253"/>
+      <parameter metaid="parameters_005" name="k_3 " value="0.53556121601179"/>
+      <parameter metaid="parameters_006" name="k4 " value="0.312998758568583"/>
+      <parameter metaid="parameters_007" name="k5 " value="0.914269757869631"/>
+      <parameter metaid="parameters_008" name="k_5 " value="1.09376908881918"/>
+      <parameter metaid="parameters_009" name="k6 " value="1.8715099891227"/>
+      <parameter metaid="parameters_010" name="k7 " value="1.1227408282677"/>
+      <parameter metaid="parameters_011" name="k_7 " value="0.890677505282248"/>
+      <parameter metaid="parameters_012" name="k8 " value="0.190360388456303"/>
+      <parameter metaid="parameters_013" name="k9 " value="4.56772208262039"/>
+      <parameter metaid="parameters_014" name="k_9 " value="0.218927505201088"/>
+      <parameter metaid="parameters_015" name="k10 " value="0.139624237481872"/>
+      <parameter metaid="parameters_016" name="k11 " value="0.226065540000152"/>
+      <parameter metaid="parameters_017" name="k_11 " value="4.42349594723427"/>
+      <parameter metaid="parameters_018" name="k12 " value="7.32394348742912"/>
+      <parameter metaid="parameters_019" name="k13 " value="0.0829611338342396"/>
+      <parameter metaid="parameters_020" name="k_13 " value="12.0538371859532"/>
+      <parameter metaid="parameters_021" name="k14 " value="0.0171365211483453"/>
+      <parameter metaid="parameters_022" name="k_14 " value="58.3549012861669"/>
+      <parameter metaid="parameters_023" name="k15 " value="0.00651190521056294"/>
+      <parameter metaid="parameters_024" name="k_15 " value="153.564888871217"/>
+      <parameter metaid="parameters_025" name="k16 " value="6.82196395287987"/>
+      <parameter metaid="parameters_026" name="k_16 " value="0.146585353852222"/>
+      <parameter metaid="parameters_027" name="k17 " value="0.701284071296526"/>
+      <parameter metaid="parameters_028" name="k_17 " value="1.42595567321415"/>
+    </listOfParameters>
+    <listOfReactions>
+      <reaction metaid="reactions_001" id="catalysis1" name="catalysis1" reversible="false">
+        <listOfReactants>
+          <speciesReference metaid="species_001" species="pAMPK"/>
+          <speciesReference metaid="species_002" species="TSC2"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference metaid="species_016" species="C1"/>
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference metaid="species_001" species="pAMPK"/>
+          <modifierSpeciesReference metaid="species_002" species="TSC2"/>
+        </listOfModifiers>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> k1 </ci>
+              <ci> pAMPK </ci>
+              <ci> TSC2 </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction metaid="reactions_002" id="catalysis_1" name="catalysis_1" reversible="false">
+        <listOfReactants>
+          <speciesReference metaid="species_016" species="C1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference metaid="species_001" species="pAMPK"/>
+          <speciesReference metaid="species_002" species="TSC2"/>
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference metaid="species_016" species="C1"/>
+        </listOfModifiers>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> k_1 </ci>
+              <ci> C1 </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction metaid="reactions_003" id="catalysis2" name="catalysis2" reversible="false">
+        <listOfReactants>
+          <speciesReference metaid="species_016" species="C1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference metaid="species_001" species="pAMPK"/>
+          <speciesReference metaid="species_003" species="pTSC2"/>
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference metaid="species_016" species="C1"/>
+        </listOfModifiers>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> k2 </ci>
+              <ci> C1 </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction metaid="reactions_004" id="inhibition1" name="inhibition1" reversible="false">
+        <listOfReactants>
+          <speciesReference metaid="species_003" species="pTSC2"/>
+          <speciesReference metaid="species_004" species="RhebGTP"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference metaid="species_017" species="C2"/>
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference metaid="species_003" species="pTSC2"/>
+          <modifierSpeciesReference metaid="species_004" species="RhebGTP"/>
+        </listOfModifiers>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> k3 </ci>
+              <ci> pTSC2 </ci>
+              <ci> RhebGTP </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction metaid="reactions_005" id="inhibition_1" name="inhibition_1" reversible="false">
+        <listOfReactants>
+          <speciesReference metaid="species_017" species="C2"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference metaid="species_003" species="pTSC2"/>
+          <speciesReference metaid="species_004" species="RhebGTP"/>
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference metaid="species_017" species="C2"/>
+        </listOfModifiers>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> k_3 </ci>
+              <ci> C2 </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction metaid="reactions_006" id="inhibition2" name="inhibition2" reversible="false">
+        <listOfReactants>
+          <speciesReference metaid="species_017" species="C2"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference metaid="species_003" species="pTSC2"/>
+          <speciesReference metaid="species_005" species="RhebGDP"/>
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference metaid="species_017" species="C2"/>
+        </listOfModifiers>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> k4 </ci>
+              <ci> C2 </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction metaid="reactions_007" id="activation1" name="activation1" reversible="false">
+        <listOfReactants>
+          <speciesReference metaid="species_006" species="ZGEF"/>
+          <speciesReference metaid="species_005" species="RhebGDP"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference metaid="species_018" species="C3"/>
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference metaid="species_006" species="ZGEF"/>
+          <modifierSpeciesReference metaid="species_005" species="RhebGDP"/>
+        </listOfModifiers>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> k5 </ci>
+              <ci> ZGEF </ci>
+              <ci> RhebGDP </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction metaid="reactions_008" id="activation_1" name="activation_1" reversible="false">
+        <listOfReactants>
+          <speciesReference metaid="species_018" species="C3"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference metaid="species_006" species="ZGEF"/>
+          <speciesReference metaid="species_005" species="RhebGDP"/>
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference metaid="species_018" species="C3"/>
+        </listOfModifiers>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> k_5 </ci>
+              <ci> C3 </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction metaid="reactions_009" id="activation2" name="activation2" reversible="false">
+        <listOfReactants>
+          <speciesReference metaid="species_018" species="C3"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference metaid="species_006" species="ZGEF"/>
+          <speciesReference metaid="species_004" species="RhebGTP"/>
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference metaid="species_018" species="C3"/>
+        </listOfModifiers>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> k6 </ci>
+              <ci> C3 </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction metaid="reactions_010" id="binding1" name="binding1" reversible="false">
+        <listOfReactants>
+          <speciesReference metaid="species_004" species="RhebGTP"/>
+          <speciesReference metaid="species_007" species="mTORC1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference metaid="species_019" species="C4"/>
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference metaid="species_004" species="RhebGTP"/>
+          <modifierSpeciesReference metaid="species_007" species="mTORC1"/>
+        </listOfModifiers>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> k7 </ci>
+              <ci> RhebGTP </ci>
+              <ci> mTORC1 </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction metaid="reactions_011" id="binding_1" name="binding_1" reversible="false">
+        <listOfReactants>
+          <speciesReference metaid="species_019" species="C4"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference metaid="species_004" species="RhebGTP"/>
+          <speciesReference metaid="species_007" species="mTORC1"/>
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference metaid="species_019" species="C4"/>
+        </listOfModifiers>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> k_7 </ci>
+              <ci> C4 </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction metaid="reactions_012" id="binding2" name="binding2" reversible="false">
+        <listOfReactants>
+          <speciesReference metaid="species_019" species="C4"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference metaid="species_004" species="RhebGTP"/>
+          <speciesReference metaid="species_013" species="pmTORC1"/>
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference metaid="species_019" species="C4"/>
+        </listOfModifiers>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> k8 </ci>
+              <ci> C4 </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction metaid="reactions_013" id="activation3" name="activation3" reversible="false">
+        <listOfReactants>
+          <speciesReference metaid="species_013" species="pmTORC1"/>
+          <speciesReference metaid="species_014" species="S6K1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference metaid="species_020" species="C5"/>
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference metaid="species_013" species="pmTORC1"/>
+          <modifierSpeciesReference metaid="species_014" species="S6K1"/>
+        </listOfModifiers>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> k9 </ci>
+              <ci> pmTORC1 </ci>
+              <ci> S6K1 </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction metaid="reactions_014" id="activation_3" name="activation_3" reversible="false">
+        <listOfReactants>
+          <speciesReference metaid="species_020" species="C5"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference metaid="species_013" species="pmTORC1"/>
+          <speciesReference metaid="species_014" species="S6K1"/>
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference metaid="species_020" species="C5"/>
+        </listOfModifiers>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> k_9 </ci>
+              <ci> C5 </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction metaid="reactions_015" id="activation4" name="activation4" reversible="false">
+        <listOfReactants>
+          <speciesReference metaid="species_020" species="C5"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference metaid="species_013" species="pmTORC1"/>
+          <speciesReference metaid="species_015" species="pS6K1"/>
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference metaid="species_020" species="C5"/>
+        </listOfModifiers>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> k10 </ci>
+              <ci> C5 </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction metaid="reactions_016" id="binding3" name="binding3" reversible="false">
+        <listOfReactants>
+          <speciesReference metaid="species_004" species="RhebGTP"/>
+          <speciesReference metaid="species_009" species="Raptor"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference metaid="species_021" species="C6"/>
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference metaid="species_004" species="RhebGTP"/>
+          <modifierSpeciesReference metaid="species_009" species="Raptor"/>
+        </listOfModifiers>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> k11 </ci>
+              <ci> Raptor </ci>
+              <ci> RhebGTP </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction metaid="reactions_017" id="binding_3" name="binding_3" reversible="false">
+        <listOfReactants>
+          <speciesReference metaid="species_021" species="C6"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference metaid="species_004" species="RhebGTP"/>
+          <speciesReference metaid="species_009" species="Raptor"/>
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference metaid="species_021" species="C6"/>
+        </listOfModifiers>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> k_11 </ci>
+              <ci> C6 </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction metaid="reactions_018" id="binding4" name="binding4" reversible="false">
+        <listOfReactants>
+          <speciesReference metaid="species_021" species="C6"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference metaid="species_004" species="RhebGTP"/>
+          <speciesReference metaid="species_010" species="pRaptor"/>
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference metaid="species_021" species="C6"/>
+        </listOfModifiers>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> k12 </ci>
+              <ci> C6 </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction metaid="reactions_019" id="binding5" name="binding5" reversible="false">
+        <listOfReactants>
+          <speciesReference metaid="species_011" species="Deptor"/>
+          <speciesReference metaid="species_007" species="mTORC1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference metaid="species_022" species="C7"/>
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference metaid="species_011" species="Deptor"/>
+          <modifierSpeciesReference metaid="species_007" species="mTORC1"/>
+        </listOfModifiers>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> k13 </ci>
+              <ci> Deptor </ci>
+              <ci> mTORC1 </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction metaid="reactions_020" id="binding_5" name="binding_5" reversible="false">
+        <listOfReactants>
+          <speciesReference metaid="species_022" species="C7"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference metaid="species_011" species="Deptor"/>
+          <speciesReference metaid="species_007" species="mTORC1"/>
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference metaid="species_022" species="C7"/>
+        </listOfModifiers>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> k_13 </ci>
+              <ci> C7 </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction metaid="reactions_021" id="binding6" name="binding6" reversible="false">
+        <listOfReactants>
+          <speciesReference metaid="species_008" species="PRAS40"/>
+          <speciesReference metaid="species_007" species="mTORC1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference metaid="species_023" species="C8"/>
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference metaid="species_008" species="PRAS40"/>
+          <modifierSpeciesReference metaid="species_007" species="mTORC1"/>
+        </listOfModifiers>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> k14 </ci>
+              <ci> PRAS40 </ci>
+              <ci> mTORC1 </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction metaid="reactions_022" id="binding_6" name="binding_6" reversible="false">
+        <listOfReactants>
+          <speciesReference metaid="species_023" species="C8"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference metaid="species_008" species="PRAS40"/>
+          <speciesReference metaid="species_007" species="mTORC1"/>
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference metaid="species_023" species="C8"/>
+        </listOfModifiers>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> k_14 </ci>
+              <ci> C8 </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction metaid="reactions_023" id="binding7" name="binding7" reversible="false">
+        <listOfReactants>
+          <speciesReference metaid="species_008" species="PRAS40"/>
+          <speciesReference metaid="species_009" species="Raptor"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference metaid="species_024" species="C9"/>
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference metaid="species_008" species="PRAS40"/>
+          <modifierSpeciesReference metaid="species_009" species="Raptor"/>
+        </listOfModifiers>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> k15 </ci>
+              <ci> PRAS40 </ci>
+              <ci> Raptor </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction metaid="reactions_024" id="binding_7" name="binding_7" reversible="false">
+        <listOfReactants>
+          <speciesReference metaid="species_024" species="C9"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference metaid="species_008" species="PRAS40"/>
+          <speciesReference metaid="species_009" species="Raptor"/>
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference metaid="species_024" species="C9"/>
+        </listOfModifiers>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> k_15 </ci>
+              <ci> C9 </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction metaid="reactions_025" id="binding8" name="binding8" reversible="false">
+        <listOfReactants>
+          <speciesReference metaid="species_012" species="mLST8"/>
+          <speciesReference metaid="species_007" species="mTORC1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference metaid="species_025" species="C10"/>
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference metaid="species_012" species="mLST8"/>
+          <modifierSpeciesReference metaid="species_007" species="mTORC1"/>
+        </listOfModifiers>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> k16 </ci>
+              <ci> mLST8 </ci>
+              <ci> mTORC1 </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction metaid="reactions_026" id="binding_8" name="binding_8" reversible="false">
+        <listOfReactants>
+          <speciesReference metaid="species_025" species="C10"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference metaid="species_012" species="mLST8"/>
+          <speciesReference metaid="species_007" species="mTORC1"/>
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference metaid="species_025" species="C10"/>
+        </listOfModifiers>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> k_16 </ci>
+              <ci> C10 </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction metaid="reactions_027" id="binding9" name="binding9" reversible="false">
+        <listOfReactants>
+          <speciesReference metaid="species_009" species="Raptor"/>
+          <speciesReference metaid="species_007" species="mTORC1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference metaid="species_026" species="C11"/>
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference metaid="species_009" species="Raptor"/>
+          <modifierSpeciesReference metaid="species_007" species="mTORC1"/>
+        </listOfModifiers>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> k17 </ci>
+              <ci> Raptor </ci>
+              <ci> mTORC1 </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction metaid="reactions_028" id="binding_9" name="binding_9" reversible="false">
+        <listOfReactants>
+          <speciesReference metaid="species_026" species="C11"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference metaid="species_009" species="Raptor"/>
+          <speciesReference metaid="species_007" species="mTORC1"/>
+        </listOfProducts>
+        <listOfModifiers>
+          <modifierSpeciesReference metaid="species_026" species="C11"/>
+        </listOfModifiers>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> k_17 </ci>
+              <ci> C11 </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+    </listOfReactions>
+  </model>
+</sbml>
